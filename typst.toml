@@ -1,0 +1,22 @@
+[package]
+name = "yamabook"
+version = "0.1.0"
+compiler = "0.11.0"
+entrypoint = "lib.typ"
+authors = ["yamnor <https://nory.jp/>"]
+repository = "https://github.com/yamnor/yamabook"
+license = "MIT"
+description = "Typst style for Japanese books, based on the LaTeX jsbook layout."
+keywords = [
+  "book",
+  "japanese",
+  "jsbook",
+  "typst",
+]
+categories = ["book"]
+disciplines = []
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "thumbnail.png"
